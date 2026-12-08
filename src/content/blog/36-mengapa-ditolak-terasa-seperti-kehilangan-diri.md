@@ -48,9 +48,9 @@ Orang sering menggambarkan putus cinta sebagai "kehilangan seseorang." Itu benar
 
 Yang hilang bukan hanya dia. Yang hilang juga versi diri yang ada bersama dia. Versi diri yang mengenal dia. Versi diri yang merencanakan masa depan dengan dia. Versi diri yang merasa aman karena dia ada. Versi diri yang, tanpa dia, tidak lagi tahu harus menjadi siapa.
 
-Ini bukan sekadar cara bicara. Penelitian tentang **self-concept clarity** — seberapa yakin dan stabil seseorang memahami dirinya sendiri — menunjukkan bahwa setelah putus cinta, skor self-concept clarity menurun. Orang tidak lagi yakin siapa mereka. Mereka tidak lagi yakin apa yang mereka inginkan. Mereka tidak lagi yakin apa yang membuat mereka bahagia.
+Penelitian tentang **self-concept clarity** — seberapa yakin dan stabil seseorang memahami dirinya sendiri — menunjukkan bahwa setelah putus cinta, skor self-concept clarity menurun. Orang tidak lagi yakin siapa mereka. Mereka tidak lagi yakin apa yang mereka inginkan. Mereka tidak lagi yakin apa yang membuat mereka bahagia.
 
-Mengapa? Karena diri tidak terbentuk dalam ruang hampa. Diri terbentuk dalam hubungan.
+Mengapa? Karena diri tidak terbentuk dalam ruang hampa. Diri terbentuk dalam hubungan. Ini adalah sintesis dari berbagai penelitian dalam sosiologi dan psikologi sosial, bukan temuan dari satu studi tunggal.
 
 ### Diri yang Terbentuk dalam Hubungan
 
@@ -78,7 +78,7 @@ Ini adalah model teoretis, bukan fakta yang sudah sepenuhnya mapan. Tetapi ia me
 
 Penelitian tentang putus cinta dan self-concept mendukung gagasan ini. Pada tahun 2010, Erica Slotter, Wendi Gardner, dan Eli Finkel menerbitkan sebuah studi yang mengukur self-concept clarity sebelum dan sesudah putus cinta. Mereka menemukan bahwa orang yang baru saja mengalami putus cinta melaporkan penurunan self-concept clarity — mereka merasa kurang yakin tentang siapa diri mereka, apa yang mereka inginkan, dan apa yang membuat mereka bahagia.
 
-Penurunan ini tidak hanya terjadi pada orang yang sangat bergantung pada pasangannya. Ia terjadi pada banyak orang, pada tingkat yang berbeda-beda. Semakin dekat hubungannya, semakin besar penurunannya. Semakin banyak diri yang terbentuk dalam hubungan itu, semakin banyak yang hilang ketika hubungan itu berakhir.
+Penurunan ini terjadi pada banyak orang, bukan hanya pada mereka yang sangat bergantung pada pasangannya. Tetapi seberapa besar penurunannya bisa berbeda-beda antar individu, tergantung pada berbagai faktor. Yang bisa dikatakan dari penelitian ini adalah bahwa putus cinta, secara umum, mengganggu cara seseorang memahami dirinya sendiri.
 
 Ini bisa menjelaskan mengapa putus cinta terasa seperti kehilangan diri sendiri. Bukan karena orang itu lemah. Bukan karena mereka terlalu bergantung. Karena mereka telah membangun sebagian dari diri mereka dalam hubungan itu. Ketika hubungan itu berakhir, bagian itu ikut hilang.
 
@@ -104,7 +104,7 @@ Kembali ke pengalaman yang lebih umum. Rasa sakit karena ditolak adalah nyata. T
 
 Ada kalanya penolakan itu wajar. Jika Anda baru saja mengalami putus cinta, rasa sakit itu adalah respons normal terhadap kehilangan yang nyata. Berkabung membutuhkan waktu. Tidak ada jadwal yang harus dipenuhi.
 
-Ada kalanya penolakan itu tidak proporsional. Jika rasa sakit itu terasa jauh lebih besar dari kehilangan yang sebenarnya, mungkin ada sesuatu yang lebih dalam yang aktif — mungkin luka lama, mungkin pola yang terbentuk sejak dulu.
+Ada kalanya penolakan itu tidak proporsional. Jika rasa sakit itu terasa jauh lebih besar dari kehilangan yang sebenarnya, mungkin ada sesuatu yang lebih dalam yang aktif — mungkin luka lama, mungkin pola lama yang terbentuk sejak dulu.
 
 Membedakan keduanya tidak selalu mudah. Tetapi pertanyaannya bisa membantu: apakah rasa sakit ini sebanding dengan kehilangan yang sebenarnya? Atau apakah rasa sakit ini lebih besar karena ia memicu sesuatu yang lebih dalam — keyakinan bahwa saya tidak layak, yang sudah ada sebelum orang ini datang?
 
@@ -161,7 +161,7 @@ Jika Anda bisa membedakan kelima kategori ini, Anda tidak hanya memahami artikel
 ### Referensi
 
 - Cooley, C. H. (1902). *Human Nature and the Social Order*. Charles Scribner's Sons. — Sumber klasik untuk konsep looking-glass self. Ini adalah kerangka teoretis, bukan temuan empiris.
-- Leary, M. R. (2005). Sociometer theory and the pursuit of relational value: Getting to the root of self-esteem. *European Review of Social Psychology*, 16(1), 75–111. — Kerangka teoretis yang menghubungkan harga diri dengan penerimaan sosial. Berguna untuk memahami mengapa penolakan menyentuh nilai diri, tetapi ini adalah model, bukan fakta yang sudah final.
+- Leary, M. R. (2005). Sociometer theory and the pursuit of relational value: Getting to the root of self-esteem. *European Review of Social Psychology*, 16(1), 75–111. — Kerangka teoretis yang menghubungkan harga diri dengan penerimaan sosial. Ini adalah model, bukan fakta yang sudah final.
 - Slotter, E. B., Gardner, W. L., & Finkel, E. J. (2010). Who am I without you? The influence of romantic breakup on the self-concept. *Personality and Social Psychology Bulletin*, 36(2), 147–160. — Studi empiris yang menunjukkan penurunan self-concept clarity setelah putus cinta. Temuan ini spesifik untuk populasi yang diteliti dan tidak bisa digeneralisasi tanpa batas.
 
-**Catatan tentang klaim:** Klaim bahwa "diri terbentuk dalam hubungan" adalah sintesis dari literatur sosiologi dan psikologi sosial. Tidak ada satu studi yang mengatakan persis seperti itu. Ini adalah interpretasi yang masuk akal, bukan temuan langsung. Klaim bahwa penolakan "menyentuh nilai diri" didukung oleh sociometer theory sebagai model teoretis, bukan sebagai fakta empiris yang sudah final.
+**Catatan tentang klaim:** Klaim bahwa "diri terbentuk dalam hubungan" adalah sintesis dari literatur sosiologi dan psikologi sosial, bukan temuan dari satu studi. Klaim tentang seberapa besar penurunan self-concept clarity dan siapa yang paling terdampak tidak bisa disimpulkan secara pasti dari penelitian yang dikutip. Semua referensi di atas belum diverifikasi dalam sesi ini dan perlu dicek oleh manusia.
